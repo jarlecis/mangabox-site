@@ -71,15 +71,24 @@
     a.btn-secondary:hover { background: rgba(255, 255, 255, 0.04); }
     footer {
       margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
       font-size: 0.85rem;
       color: var(--muted);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
     }
     footer a { color: #818cf8; text-decoration: none; }
+    .amazon-disclosure {
+      font-size: 0.8rem;
+      color: #71717a;
+    }
   </style>
 </head>
 <body>
   <main class="container">
-    <span class="badge">Aplicativo Android</span>
+    <span class="badge">Aplicativo Android • Em breve na Google Play</span>
     <h1>MangáBox</h1>
     <p>Catalogação inteligente de mangás com leitor de código de barras (ISBN), controle de leitura, lista de desejos e acompanhamento de coleção.</p>
     <div class="links">
@@ -87,7 +96,8 @@
       <a class="btn btn-secondary" href="./excluir-conta.html">Solicitar Exclusão de Conta e Dados</a>
     </div>
     <footer>
-      Dúvidas ou suporte: <a href="mailto:contato@mangabox.com.br">contato@mangabox.com.br</a>
+      <div>Dúvidas ou suporte: <a href="mailto:contato@mangabox.com.br">contato@mangabox.com.br</a></div>
+      <div class="amazon-disclosure">Como Associado da Amazon, eu ganho com compras qualificadas.</div>
     </footer>
   </main>
 </body>
