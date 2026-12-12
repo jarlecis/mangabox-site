@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MangáBox • Organize sua coleção de mangás</title>
+  <style>
+    :root {
+      --bg: #121214;
+      --surface: #1c1c21;
+      --border: #2c2c35;
+      --text: #f4f4f5;
+      --muted: #a1a1aa;
+      --primary: #6366f1;
+      --primary-hover: #4f46e5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 24px 16px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 640px;
+      width: 100%;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 28px;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(99, 102, 241, 0.15);
+      color: #818cf8;
+      border: 1px solid rgba(99, 102, 241, 0.35);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: 2rem; margin-bottom: 12px; }
+    p { color: var(--muted); margin-bottom: 28px; }
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    a.btn {
+      display: block;
+      padding: 14px 20px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.2s;
+    }
+    a.btn-primary { background: var(--primary); color: #fff; }
+    a.btn-primary:hover { background: var(--primary-hover); }
+    a.btn-secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    a.btn-secondary:hover { background: rgba(255, 255, 255, 0.04); }
+    footer {
+      margin-top: 28px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    footer a { color: #818cf8; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">Aplicativo Android</span>
+    <h1>MangáBox</h1>
+    <p>Catalogação inteligente de mangás com leitor de código de barras (ISBN), controle de leitura, lista de desejos e acompanhamento de coleção.</p>
+    <div class="links">
+      <a class="btn btn-primary" href="./privacidade.html">Política de Privacidade</a>
+      <a class="btn btn-secondary" href="./excluir-conta.html">Solicitar Exclusão de Conta e Dados</a>
+    </div>
+    <footer>
+      Dúvidas ou suporte: <a href="mailto:contato@mangabox.com.br">contato@mangabox.com.br</a>
+    </footer>
+  </main>
+</body>
+</html>

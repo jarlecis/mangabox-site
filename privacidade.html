@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade • MangáBox</title>
+  <style>
+    :root {
+      --bg: #121214;
+      --surface: #1c1c21;
+      --border: #2c2c35;
+      --text: #f4f4f5;
+      --muted: #a1a1aa;
+      --accent: #818cf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 32px 16px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 28px;
+    }
+    .top-link {
+      display: inline-block;
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.9rem;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: 1.85rem; margin-bottom: 6px; }
+    .updated { color: var(--muted); font-size: 0.9rem; margin-bottom: 28px; }
+    h2 {
+      font-size: 1.2rem;
+      color: var(--accent);
+      margin-top: 26px;
+      margin-bottom: 10px;
+    }
+    p, li { color: #d4d4d8; margin-bottom: 12px; }
+    ul { padding-left: 22px; margin-bottom: 14px; }
+    a { color: var(--accent); }
+    .box {
+      background: rgba(99, 102, 241, 0.08);
+      border-left: 3px solid var(--accent);
+      padding: 14px 16px;
+      border-radius: 6px;
+      margin: 18px 0;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <a class="top-link" href="./index.html">← Voltar para MangáBox</a>
+    <h1>Política de Privacidade</h1>
+    <p class="updated">Última atualização: 12 de dezembro de 2026</p>
+
+    <p>O <strong>MangáBox</strong> ("nós", "nosso" ou "aplicativo") respeita a sua privacidade e está comprometido com a proteção dos seus dados pessoais, em conformidade com a Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018).</p>
+
+    <h2>1. Dados que Coletamos</h2>
+    <ul>
+      <li><strong>Dados de Cadastro e Autenticação:</strong> endereço de e-mail, nome de exibição e identificador único de usuário para criação e sincronização da sua conta.</li>
+      <li><strong>Dados da Coleção:</strong> informações sobre mangás cadastrados, volumes lidos, notas pessoais, lista de desejos e conexões de amizade dentro do aplicativo.</li>
+      <li><strong>Imagens Enviadas pelo Usuário:</strong> foto de perfil ou imagens de capas selecionadas voluntariamente por você a partir da galeria do dispositivo.</li>
+      <li><strong>Tokens de Notificação:</strong> identificador técnico do dispositivo (Firebase Cloud Messaging / Expo Push Token) utilizado exclusivamente para enviar alertas solicitados ou notificações relevantes do aplicativo.</li>
+    </ul>
+
+    <h2>2. Permissões do Dispositivo</h2>
+    <ul>
+      <li><strong>Câmera (<code>android.permission.CAMERA</code>):</strong> utilizada exclusivamente para escanear códigos de barras (ISBN) de mangás no momento em que você aciona o leitor. Nenhuma imagem ou vídeo da câmera é gravado ou enviado aos nossos servidores.</li>
+      <li><strong>Galeria / Fotos:</strong> acessada apenas quando você escolhe alterar sua foto de perfil ou adicionar uma capa personalizada.</li>
+    </ul>
+
+    <h2>3. Como Utilizamos os Dados</h2>
+    <p>Os dados coletados são utilizados estritamente para:</p>
+    <ul>
+      <li>Autenticar o seu acesso e manter sua coleção sincronizada na nuvem entre dispositivos;</li>
+      <li>Permitir o compartilhamento opcional de listas e progresso de leitura com amigos adicionados;</li>
+      <li>Enviar notificações sobre novidades, lançamentos ou interações na plataforma;</li>
+      <li>Garantir a segurança, estabilidade e melhoria contínua do aplicativo.</li>
+    </ul>
+
+    <h2>4. Compartilhamento e Serviços de Terceiros</h2>
+    <p><strong>Não vendemos nem alugamos seus dados pessoais.</strong> Para operar a infraestrutura do aplicativo, utilizamos provedores confiáveis sob rígidos padrões de segurança:</p>
+    <ul>
+      <li><strong>Supabase:</strong> hospedagem do banco de dados, autenticação e armazenamento de imagens.</li>
+      <li><strong>Google Firebase / Expo:</strong> entrega de notificações push no Android.</li>
+      <li><strong>Programa de Associados da Amazon:</strong> o aplicativo pode exibir links externos para consulta e compra de mangás na Amazon Brasil. Ao clicar nesses links, você será redirecionado para o ambiente da Amazon, sujeito às políticas de privacidade da própria plataforma.</li>
+    </ul>
+
+    <h2>5. Armazenamento, Segurança e Retenção</h2>
+    <p>Seus dados são trafegados via conexão criptografada (HTTPS/TLS) e armazenados com políticas de controle de acesso por usuário. Mantemos suas informações enquanto sua conta estiver ativa.</p>
+
+    <h2>6. Seus Direitos e Exclusão de Dados</h2>
+    <p>Você pode acessar, corrigir ou excluir seus dados a qualquer momento. Para encerrar sua conta e apagar permanentemente seus registros, consulte nossa página de <a href="./excluir-conta.html">Exclusão de Conta e Dados</a> ou envie um e-mail para <a href="mailto:contato@mangabox.com.br">contato@mangabox.com.br</a>.</p>
+
+    <div class="box">
+      <strong>Controlador e Contato:</strong><br />
+      MangáBox • E-mail: <a href="mailto:contato@mangabox.com.br">contato@mangabox.com.br</a>
+    </div>
+  </main>
+</body>
+</html>
